@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Registration | Alex Morgan</title><link rel="stylesheet" href="style.css"></head><body>
+<header class="site-header"><a class="brand" href="index.html">AM<span>.</span></a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="resume.html">Résumé</a><a class="active" href="register.html">Register</a></nav></header>
+<main class="form-page"><div class="form-intro"><p class="eyebrow">SAMPLE APPLICATION</p><h1>Let’s get started.</h1><p class="lead">Share a few details below. After submission, your information will appear on this page for review.</p><div class="note"><strong>Offline preview</strong><br>Submissions are displayed here and are not saved. Use a PHP server for the PHP version.</div></div>
+<div class="form-card"><form id="preview-form">
+<label for="name">Full name <span>*</span></label><input id="name" name="name" autocomplete="name" required placeholder="Your name">
+<label for="email">Email address <span>*</span></label><input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+<label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="Optional">
+<label for="program">Program of interest <span>*</span></label><select id="program" name="program" required><option value="">Choose a program</option><option>Web Development</option><option>Information Technology</option><option>Digital Design</option><option>Other</option></select>
+<label for="message">Message</label><textarea id="message" name="message" rows="4" placeholder="Anything else you would like us to know?"></textarea>
+<p class="required-note">* Required fields</p><button class="button" type="submit">Submit application</button></form>
+<section id="preview-result" hidden><div class="success-mark">✓</div><p class="eyebrow">SUBMISSION RECEIVED</p><h2>Thank you.</h2><p>Here are the details you submitted:</p><dl class="submitted-data" id="preview-details"></dl><button class="button" id="reset-preview" type="button">Submit another response</button></section></div></main>
+<footer><span>© <span data-year></span> JAYANT N· Student portfolio</span><a href="index.html">Back to home</a></footer><script src="app.js"></script><script src="preview.js"></script></body></html>
